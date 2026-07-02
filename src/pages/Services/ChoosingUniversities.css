@@ -1,0 +1,301 @@
+.choosing-page {
+  padding-top: 0;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(191, 219, 254, 0.35), transparent 36%),
+    radial-gradient(circle at 84% 15%, rgba(216, 180, 254, 0.24), transparent 34%),
+    linear-gradient(180deg, #eff5ff 0%, #edf3ff 56%, #f4f7ff 100%);
+}
+
+.choosing-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url('/images/service1.png');
+  background-size: cover;
+  background-position: top center;
+  opacity: 0.16;
+}
+
+.choosing-page::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 280px;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgba(176, 196, 255, 0.16), transparent),
+    url('/images/home/home4.jpg');
+  background-size: cover;
+  background-position: center bottom;
+  opacity: 0.24;
+}
+
+.cu-hero {
+  width: 100vw;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  border-radius: 0;
+  overflow: hidden;
+  margin: 0 0 2rem;
+  min-height: 480px;
+  background-image:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.62), rgba(18, 33, 84, 0.36)),
+    url('/images/service1.png');
+  background-size: cover;
+  background-position: center top;
+  box-shadow: inset 0 -100px 120px rgba(236, 245, 255, 0.28);
+}
+
+.cu-hero-overlay {
+  height: 100%;
+  min-height: 480px;
+  padding: 2rem 1.2rem 2.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cu-hero .page-title {
+  max-width: 1000px;
+  margin-bottom: 0.95rem;
+  font-size: clamp(2.4rem, 5.4vw, 4rem);
+  background: linear-gradient(90deg, #6ea8ff 0%, #7f6dff 55%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cu-hero .page-title::after {
+  background: linear-gradient(90deg, #93c5fd, #c4b5fd);
+}
+
+.cu-hero p {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+  color: #dbe8ff;
+  font-size: 1.06rem;
+}
+
+.cu-panel {
+  max-width: 1120px;
+  margin: 0 auto 2.2rem;
+  padding: 0.5rem 0.6rem;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.cu-panel h2 {
+  margin: 0 0 0.8rem;
+  text-align: center;
+  color: #2f4ea5;
+  font-size: clamp(1.4rem, 2.1vw, 2rem);
+}
+
+.cu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.cu-card {
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  padding: 1.15rem 1.1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 10px 20px rgba(78, 120, 220, 0.16);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cu-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: #e6f0ff;
+  color: #2563eb;
+  flex-shrink: 0;
+  animation: cu-float 4s ease-in-out infinite;
+}
+
+.cu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 28px rgba(78, 120, 220, 0.24);
+}
+
+.cu-card h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.15rem;
+  color: #0f2f64;
+}
+
+.cu-card p {
+  margin: 0;
+  color: #3f4d63;
+  line-height: 1.5;
+}
+
+.cu-subtitle {
+  text-align: center;
+  color: #475569;
+  margin-bottom: 1.25rem;
+}
+
+.cu-process {
+  display: none;
+}
+
+.cu-process-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.cu-process-cards {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.cu-process-card {
+  display: flex;
+  gap: 0.8rem;
+  padding: 1rem 1rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  border-radius: 16px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 20px rgba(78, 120, 220, 0.16);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cu-process-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: linear-gradient(145deg, #e0eeff, #f0f6ff);
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.cu-process-card h3,
+.cu-process-timeline h3 {
+  margin: 0 0 0.2rem;
+  color: #102a55;
+  font-size: 1.07rem;
+}
+
+.cu-process-card p,
+.cu-process-timeline p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.cu-process-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 28px rgba(78, 120, 220, 0.24);
+}
+
+.cu-process-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0.2rem 0 0 0.75rem;
+  position: relative;
+  display: grid;
+  gap: 0.95rem;
+}
+
+.cu-process-timeline::before {
+  content: "";
+  position: absolute;
+  left: 1.35rem;
+  top: 10px;
+  bottom: 14px;
+  width: 2px;
+  background: linear-gradient(#60a5fa, #c4b5fd);
+}
+
+.cu-process-timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0.65rem;
+  align-items: start;
+  padding: 0.35rem 0;
+}
+
+.cu-node {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 2px solid #60a5fa;
+  color: #2563eb;
+  display: grid;
+  place-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.cu-process-timeline li > div {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  border-radius: 14px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 0.65rem 0.75rem;
+  box-shadow: 0 10px 20px rgba(78, 120, 220, 0.16);
+}
+
+@media (max-width: 900px) {
+  .cu-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cu-process-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cu-process-timeline {
+    padding-left: 0.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cu-hero,
+  .cu-hero-overlay {
+    min-height: 340px;
+  }
+
+  .cu-panel {
+    padding: 0.2rem;
+  }
+
+  .cu-hero .page-title {
+    font-size: clamp(2rem, 8vw, 2.8rem);
+  }
+}
+
+@keyframes cu-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
